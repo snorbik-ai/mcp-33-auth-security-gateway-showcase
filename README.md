@@ -35,7 +35,13 @@ En 2026, les entreprises déploient des applications web et des flottes d'agents
 
 ---
 
-## 🧰 14 Outils MCP Exposés (Architecture Tri-Canal : stdio · CLI · SDK · HTTP)
+### 4. Architecture Bi-Étage Commerciale : Agent Pilote MCP + Analyste CISO IA (`v2.3`)
+* **Étage 1 (Petit Agent Pilote MCP — rapide & déterministe) :** orchestre `verify_site_ownership` ➔ `diagnose_site_posture` ➔ `diagnose_site_access_health` pour collecter un dossier de preuves JSON scellé (zéro hallucination).
+* **Étage 2 (Grand Modèle Expert Cybersécurité — `generate_executive_cyber_report`) :** transmet le dossier de preuves à un modèle frontier/expert (Claude Opus, Gemini Pro, ou modèle cybersécurité souverain local tel que Cisco `Foundation-Sec-8B` via Ollama) pour générer le **Rapport Exécutif B2B & Plan de Remédiation prêt à déployer** (Nginx / Traefik / FastAPI), suivi de l'offre de sécurisation clé-en-main via la Passerelle Passeport `#33`.
+
+---
+
+## 🧰 17 Outils MCP Exposés (Architecture Tri-Canal : stdio · CLI · SDK · HTTP)
 
 * **Diagnostic & Posture :** `verify_site_ownership`, `diagnose_site_posture`, `apply_approved_protection_plan`
 * **Douane & Passeport :** `auth_gateway_configure_route`, `auth_gateway_verify_passport`, `auth_gateway_register_user`
