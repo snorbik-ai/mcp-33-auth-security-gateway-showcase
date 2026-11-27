@@ -53,6 +53,18 @@ En 2026, les entreprises déploient des applications web et des flottes d'agents
 
 ---
 
+## ⚖️ Cadre Légal, Éthique & Sécurité Anti-Abus (Démo Publique & B2B)
+
+> **Usage Défensif Uniquement (Art. 323-1 à 323-3 du Code pénal) :** Ce système est strictement conçu pour auditer les applications dont vous êtes propriétaire ou mandaté par écrit.
+
+Pour prévenir tout usage détourné lorsqu'une **interface graphique / démo publique** est exposée :
+* **Preuve de propriété obligatoire avant scan :** aucun scan d'un domaine tiers n'est exécuté sans vérification préalable (`/.well-known/snorbik-verify.txt` ou `<meta name="snorbik-site-verification">`).
+* **Mode Sandbox Démo isolé :** les visiteurs sans domaine vérifié peuvent tester le rapport sur un environnement bac-à-sable dédié, sans jamais scanner de cible externe.
+* **Protection Anti-SSRF & Rate-Limiting :** blocage des plages IP internes/métadonnées cloud et quota strict par utilisateur/IP.
+* **Zéro payload offensif :** audit 100 % passif et non destructif (observation navigateur + en-têtes HTTP + contrôle `401/403`).
+
+---
+
 ## 🌐 Les 3 Piliers Cybersécurité SNORBIK AI
 
 1. **Zero-Trust Access, API Posture & Agent Gateway (`#33`, cette vitrine)** — Identité, diagnostic OWASP A–F, douane Passeport & hub multi-canaux.
